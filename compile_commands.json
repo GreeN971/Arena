@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/patrik/ITProjects/Arena/build/Debug",
+  "command": "/usr/bin/c++  -I/home/patrik/ITProjects/Arena/include -m64 -g -std=c++17 -o CMakeFiles/arena.dir/src/main.cpp.o -c /home/patrik/ITProjects/Arena/src/main.cpp",
+  "file": "/home/patrik/ITProjects/Arena/src/main.cpp",
+  "output": "CMakeFiles/arena.dir/src/main.cpp.o"
+}
+]

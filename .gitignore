@@ -1,3 +1,5 @@
-.venv
+.cache
 build
-CMakeUserPresets.json
+.venv
+main
+test
